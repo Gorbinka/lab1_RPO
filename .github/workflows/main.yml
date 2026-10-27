@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [ main, development, release ]
+    branches: [main, development, release]
   pull_request:
-    branches: [ main ]
+    branches: [main]
 
 jobs:
   test:
@@ -17,7 +17,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
 
       - name: Install dependencies
         run: |
@@ -25,4 +25,4 @@ jobs:
           pip install pytest
 
       - name: Run tests
-        run: pytest -v || echo "No tests yet"
+        run: pytest -v
