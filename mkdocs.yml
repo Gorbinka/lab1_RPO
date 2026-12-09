@@ -12,3 +12,6 @@ plugins:
       handlers:
         python:
           paths: [person1]
+
+hooks:
+  - docs/_hooks/inject_version.py
