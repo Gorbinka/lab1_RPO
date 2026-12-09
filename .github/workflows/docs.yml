@@ -22,6 +22,7 @@ jobs:
               run: |
                   pip install mkdocs
                   pip install "mkdocstrings[python]"
+                  pip install mkdocs-material
 
             - name: Build docs
               run: mkdocs build

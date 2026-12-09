@@ -1,4 +1,8 @@
 site_name: lab1_RPO Documentation
+theme:
+  name: material
+  language: ru
+
 nav:
   - Home: index.md
   - API: api.md
