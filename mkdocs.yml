@@ -1,0 +1,10 @@
+site_name: lab1_RPO Documentation
+nav:
+  - Home: index.md
+  - API: api.md
+
+plugins:
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [person1]
