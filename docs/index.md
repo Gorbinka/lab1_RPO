@@ -30,6 +30,7 @@ bash
 python -m venv .venv
 source .venv/bin/activate  # для Linux/Mac
 
+
 3. Установите зависимости:
 
 bash
